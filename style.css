@@ -1,0 +1,40 @@
+body{
+background-image: url(30751209954874211.jpg);
+
+}
+#geral{
+justify-content: center;
+align-items: center;
+background-color: rgb(122, 18, 18);
+text-align: center;
+width: 400px;
+height: 250px;
+border-radius: 10px;
+margin-left: auto;
+margin-right: auto;
+margin-top: 250px;
+color: rgb(255, 255, 255);
+}
+
+
+
+select{
+width: 250px;
+height: 30px;
+
+}
+
+
+button{
+    background-color: brown; 
+    color: #fcfcfc;
+    border-radius: 10px;
+cursor: pointer;
+height: 30px;
+}
+button:hover{
+background-color: rgb(39, 39, 94);
+border-radius: 10px;
+color: #fcfcfc;
+height: 30px;
+}
